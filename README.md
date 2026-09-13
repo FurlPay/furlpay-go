@@ -1,5 +1,9 @@
 # Furlpay Go SDK
 
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
+![Zero dependencies](https://img.shields.io/badge/Zero%20dependencies-4C1?style=flat-square)
+
 Official Furlpay server-side SDK for Go — stablecoin payments, wallets, cards, fractional investing, and webhook verification.
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/furlpay/furlpay-go.svg)](https://pkg.go.dev/github.com/furlpay/furlpay-go)
